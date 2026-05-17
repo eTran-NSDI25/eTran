@@ -22,7 +22,7 @@ git clone https://github.com/eTran-NSDI25/eTran-linux
 # Install dependencies
 sudo apt update && sudo apt-get install git fakeroot build-essential ncurses-dev xz-utils libssl-dev bc flex libelf-dev bison clang llvm libclang-dev libbpf-dev libelf-dev dwarves libmnl-dev libc6-dev-i386 libcap-dev libgoogle-perftools-dev libdwarf-dev cpufrequtils libpcap-dev automake libtool pkg-config -y
 
-cd ~/linux
+cd ~/eTran-linux
 
 make menuconfig
 
